@@ -1,0 +1,11 @@
+skill_area,skill,role,level,cover_status,next_step
+Support,Helpdesk ticket triage,IT Support Officer,Working,Covered,Keep guide updated
+Support,Printer and peripheral setup,IT Support Officer,Basic,Single cover,Train a backup
+Network,Wi-Fi troubleshooting,Network Assistant,Working,Covered,Practice survey template
+Network,Switch port checks,IT Executive,Basic,Single cover,Shadow next change
+Systems,User account creation,IT Executive,Working,Covered,Review checklist quarterly
+Systems,Backup restore drill,IT Executive,Learning,Gap,Schedule a practice drill
+Security,Password reset verification,IT Support Officer,Working,Covered,Refresh awareness session
+Security,MFA enrolment help,IT Support Officer,Basic,Single cover,Train a backup
+Applications,Spreadsheet report basics,Office Staff,Basic,Covered,Share starter template
+Applications,ERP user support,IT Executive,Working,Single cover,Document common fixes
